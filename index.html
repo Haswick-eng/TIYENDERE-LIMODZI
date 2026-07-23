@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiyendere Malawi Tours & Travel — Discover The Hidden Beauty Of Malawi</title>
+<meta name="description" content="Trip planning, transport, accommodation, entry fees, activities and consultancy across Malawi — plus typing, printing, CV writing and business plan services in Lilongwe.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,600&family=Work+Sans:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --navy:#0B2A4A;
+    --navy-deep:#071B30;
+    --cream:#FBF7EF;
+    --cream-dim:#F2EBDA;
+    --green:#1E7A46;
+    --green-dark:#124D2C;
+    --gold:#E3A73B;
+    --lake:#4FA3C4;
+    --ink:#1B2430;
+    --white:#FFFFFF;
+    --serif:'Fraunces', serif;
+    --sans:'Work Sans', sans-serif;
+    --script:'Caveat', cursive;
+    --max: 1180px;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  section{position:relative;}
+  h1,h2,h3{font-family:var(--serif); font-weight:700; line-height:1.08; letter-spacing:-0.01em;}
+  .eyebrow{
+    font-family:var(--sans); font-weight:700; font-size:0.72rem;
+    letter-spacing:0.18em; text-transform:uppercase;
+  }
+  .script{font-family:var(--script); font-weight:700;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal{opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* ---------- top strip ---------- */
+  .topstrip{
+    background:var(--navy-deep); color:var(--cream);
+    font-size:0.82rem;
+  }
+  .topstrip .wrap{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top:9px; padding-bottom:9px; gap:12px; flex-wrap:wrap;
+  }
+  .topstrip a{display:inline-flex; align-items:center; gap:6px; opacity:.92;}
+  .topstrip a:hover{opacity:1; text-decoration:underline;}
+  .topstrip .calls{display:flex; gap:18px; flex-wrap:wrap;}
+
+  /* ---------- nav ---------- */
+  header.nav{
+    background:var(--navy); color:var(--white);
+    position:sticky; top:0; z-index:60;
+    box-shadow:0 2px 18px rgba(0,0,0,0.18);
+  }
+  .navrow{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 0;
+  }
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand svg{width:46px; height:46px; flex:none;}
+  .brand .word{display:flex; flex-direction:column; line-height:1.05;}
+  .brand .word .l1{font-family:var(--serif); font-weight:700; font-size:1.02rem; color:var(--white);}
+  .brand .word .l2{font-family:var(--serif); font-weight:600; font-size:0.78rem; color:var(--gold); letter-spacing:0.04em;}
+
+  nav.links{display:flex; align-items:center; gap:30px;}
+  nav.links a{
+    font-size:0.88rem; font-weight:600; color:var(--cream); opacity:.85;
+    position:relative; padding:4px 0;
+  }
+  nav.links a::after{
+    content:""; position:absolute; left:0; bottom:-2px; width:0; height:2px;
+    background:var(--gold); transition:width .25s ease;
+  }
+  nav.links a:hover{opacity:1;}
+  nav.links a:hover::after{width:100%;}
+  .nav-cta{
+    background:var(--green); color:var(--white) !important; opacity:1 !important;
+    padding:10px 18px; border-radius:100px; font-weight:700;
+  }
+  .nav-cta::after{display:none;}
+  .nav-cta:hover{background:var(--green-dark);}
+
+  .burger{display:none; background:none; border:0; color:var(--white); cursor:pointer; padding:6px;}
+  .burger svg{width:26px; height:26px;}
+
+  @media (max-width:860px){
+    nav.links{
+      position:absolute; top:100%; left:0; right:0;
+      background:var(--navy); flex-direction:column; align-items:flex-start;
+      padding:6px 28px 22px; gap:16px;
+      max-height:0; overflow:hidden; transition:max-height .35s ease;
+    }
+    nav.links.open{max-height:340px;}
+    .burger{display:block;}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(ellipse at 82% 18%, rgba(227,167,59,0.16), transparent 45%),
+      linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color:var(--white);
+    overflow:hidden;
+    padding:76px 0 0;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.05fr 0.95fr; gap:40px; align-items:center;
+    padding-bottom:60px;
+  }
+  .hero h1{
+    font-size:clamp(2.1rem, 4.6vw, 3.4rem);
+    text-transform:uppercase;
+    letter-spacing:0.01em;
+  }
+  .hero h1 .accent{color:var(--gold);}
+  .hero .tag{
+    font-family:var(--script); font-size:clamp(1.5rem, 3vw, 2.1rem);
+    color:var(--gold); margin-top:10px; font-weight:700;
+  }
+  .hero p.lede{
+    margin-top:20px; max-width:46ch; color:rgba(255,255,255,0.82); font-size:1.02rem;
+  }
+  .hero-ctas{display:flex; gap:14px; margin-top:30px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:9px;
+    padding:14px 24px; border-radius:100px; font-weight:700; font-size:0.92rem;
+    border:2px solid transparent; cursor:pointer;
+  }
+  .btn svg{width:18px; height:18px;}
+  .btn-primary{background:var(--green); color:var(--white);}
+  .btn-primary:hover{background:var(--green-dark);}
+  .btn-ghost{border-color:rgba(255,255,255,0.5); color:var(--white);}
+  .btn-ghost:hover{border-color:var(--gold); color:var(--gold);}
+
+  .hero-art{position:relative; height:380px;}
+  .hero-art svg{width:100%; height:100%;}
+
+  .wave-divider{display:block; width:100%; line-height:0;}
+  .wave-divider svg{width:100%; height:70px; display:block;}
+
+  /* ---------- destination strip ---------- */
+  .destinations{background:var(--cream-dim); border-bottom:1px solid rgba(11,42,74,0.08);}
+  .dest-row{
+    display:flex; gap:14px; flex-wrap:wrap; justify-content:center;
+    padding:22px 0;
+  }
+  .dest-chip{
+    font-family:var(--serif); font-weight:600; font-size:0.86rem;
+    color:var(--navy); background:var(--white);
+    border:1px solid rgba(11,42,74,0.14);
+    padding:9px 18px; border-radius:100px;
+    display:flex; align-items:center; gap:8px;
+  }
+  .dest-chip .dot{width:6px; height:6px; border-radius:50%; background:var(--green);}
+
+  /* ---------- section heads ---------- */
+  .section-head{max-width:640px; margin:0 auto 54px; text-align:center;}
+  .section-head .eyebrow{color:var(--green); margin-bottom:10px; display:block;}
+  .section-head h2{font-size:clamp(1.8rem, 3.4vw, 2.5rem); color:var(--navy);}
+  .section-head p{margin-top:14px; color:#4A5568; font-size:1rem;}
+
+  /* ---------- services / journey trail ---------- */
+  .services{padding:96px 0 90px; background:var(--cream);}
+  .trail{position:relative; max-width:800px; margin:0 auto;}
+  .trail::before{
+    content:""; position:absolute; left:29px; top:6px; bottom:6px; width:2px;
+    background-image:linear-gradient(var(--green) 60%, transparent 0%);
+    background-size:2px 14px; background-repeat:repeat-y;
+  }
+  @media (max-width:640px){ .trail::before{left:23px;} }
+
+  .stop{
+    position:relative; display:flex; gap:26px; padding-bottom:46px;
+  }
+  .stop:last-child{padding-bottom:0;}
+  .stop-marker{
+    flex:none; width:60px; height:60px; border-radius:50%;
+    background:var(--navy); color:var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 0 6px var(--cream);
+    z-index:2;
+  }
+  @media (max-width:640px){ .stop-marker{width:48px; height:48px;} }
+  .stop-marker svg{width:26px; height:26px;}
+  .stop-body{padding-top:6px;}
+  .stop-body .stage{
+    font-size:0.72rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--green); display:block; margin-bottom:4px;
+  }
+  .stop-body h3{font-size:1.24rem; color:var(--navy); margin-bottom:6px;}
+  .stop-body p{color:#4A5568; font-size:0.95rem; max-width:52ch;}
+
+  /* ---------- experience gallery ---------- */
+  .experience{background:var(--navy); color:var(--white); padding:96px 0 100px;}
+  .experience .section-head .eyebrow{color:var(--gold);}
+  .experience .section-head h2{color:var(--white);}
+  .experience .section-head p{color:rgba(255,255,255,0.72);}
+
+  .exp-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;}
+  @media (max-width:900px){ .exp-grid{grid-template-columns:1fr;} }
+
+  .exp-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:22px; overflow:hidden;
+    display:flex; flex-direction:column;
+  }
+  .exp-media{
+    aspect-ratio:4/3; width:100%;
+    background:linear-gradient(160deg, #123A5E, #0B2A4A);
+    display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .exp-media img{width:100%; height:100%; object-fit:cover;}
+  .exp-media svg{width:64px; height:64px; opacity:0.85;}
+  .exp-media .cap{
+    position:absolute; bottom:12px; left:12px; right:12px;
+    font-size:0.68rem; letter-spacing:0.08em; text-transform:uppercase;
+    color:rgba(255,255,255,0.55); font-weight:600;
+  }
+  .exp-text{padding:20px 22px 26px;}
+  .exp-text h3{font-size:1.08rem; color:var(--white); margin-bottom:8px;}
+  .exp-text p{font-size:0.9rem; color:rgba(255,255,255,0.72);}
+
+  /* ---------- also do ---------- */
+  .alsodo{padding:90px 0 96px; background:var(--cream);}
+  .alsodo-panel{
+    background:var(--white); border-radius:26px;
+    border:1px solid rgba(11,42,74,0.10);
+    display:grid; grid-template-columns:0.9fr 1.1fr;
+    overflow:hidden;
+  }
+  @media (max-width:800px){ .alsodo-panel{grid-template-columns:1fr;} }
+  .alsodo-left{
+    background:var(--green); color:var(--white);
+    padding:44px 40px; display:flex; flex-direction:column; justify-content:center;
+  }
+  .alsodo-left .script{font-size:2.2rem; color:var(--gold); display:block;}
+  .alsodo-left h3{font-size:1.6rem; margin-top:6px; color:var(--white);}
+  .alsodo-left p{margin-top:12px; color:rgba(255,255,255,0.86); font-size:0.94rem; max-width:34ch;}
+
+  .alsodo-list{padding:36px 40px; display:grid; grid-template-columns:1fr 1fr; gap:22px 26px;}
+  @media (max-width:480px){ .alsodo-list{grid-template-columns:1fr;} }
+  .alsodo-item{display:flex; gap:14px; align-items:flex-start;}
+  .alsodo-item .ic{
+    flex:none; width:40px; height:40px; border-radius:12px;
+    background:var(--cream-dim); display:flex; align-items:center; justify-content:center;
+  }
+  .alsodo-item .ic svg{width:20px; height:20px; color:var(--navy);}
+  .alsodo-item h4{font-size:0.96rem; color:var(--navy); font-family:var(--serif); font-weight:700;}
+  .alsodo-item p{font-size:0.84rem; color:#5B6675; margin-top:2px;}
+
+  /* ---------- cta banner ---------- */
+  .ctaband{
+    background:var(--navy-deep); color:var(--white);
+    padding:70px 0; text-align:center;
+  }
+  .ctaband .script{font-size:2rem; color:var(--gold); display:block; margin-bottom:6px;}
+  .ctaband h2{font-size:clamp(1.6rem,3.4vw,2.3rem); color:var(--white);}
+  .ctaband p{margin:14px auto 30px; max-width:52ch; color:rgba(255,255,255,0.75);}
+  .phones{display:flex; gap:16px; justify-content:center; flex-wrap:wrap;}
+  .phone-pill{
+    display:flex; align-items:center; gap:10px;
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.16);
+    padding:14px 22px; border-radius:100px; font-weight:700; font-size:1.02rem;
+  }
+  .phone-pill svg{width:18px; height:18px; color:var(--green);}
+  .phone-pill:hover{border-color:var(--gold); color:var(--gold);}
+  .phone-pill:hover svg{color:var(--gold);}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy); color:rgba(255,255,255,0.7); padding:44px 0 28px;}
+  .foot-row{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;}
+  .foot-brand{display:flex; align-items:center; gap:10px;}
+  .foot-brand svg{width:30px; height:30px;}
+  .foot-brand span{font-family:var(--serif); font-weight:700; color:var(--white); font-size:0.95rem;}
+  .foot-links{display:flex; gap:22px; font-size:0.86rem; flex-wrap:wrap;}
+  .foot-links a:hover{color:var(--gold);}
+  .foot-bottom{
+    margin-top:28px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.1);
+    font-size:0.78rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+
+  /* ---------- floating whatsapp ---------- */
+  .float-wa{
+    position:fixed; right:22px; bottom:22px; z-index:70;
+    width:58px; height:58px; border-radius:50%;
+    background:var(--green); color:var(--white);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 10px 24px rgba(0,0,0,0.28);
+    animation:pulse 2.6s ease-in-out infinite;
+  }
+  .float-wa svg{width:28px; height:28px;}
+  .float-wa:hover{background:var(--green-dark);}
+  @keyframes pulse{
+    0%,100%{box-shadow:0 10px 24px rgba(0,0,0,0.28), 0 0 0 0 rgba(30,122,70,0.5);}
+    50%{box-shadow:0 10px 24px rgba(0,0,0,0.28), 0 0 0 10px rgba(30,122,70,0);}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ TOP STRIP ============ -->
+<div class="topstrip">
+  <div class="wrap">
+    <div class="calls">
+      <a href="tel:+265998756446">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +265 998 756 446
+      </a>
+      <a href="tel:+265885355968">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +265 885 355 968
+      </a>
+    </div>
+    <span>Lilongwe, Malawi &nbsp;•&nbsp; Open Monday – Saturday</span>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap navrow">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 60 60" fill="none">
+        <circle cx="30" cy="30" r="29" fill="#FFFFFF"/>
+        <path d="M30 10 L30 3 M30 10 L25 5 M30 10 L35 5" stroke="#E3A73B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="24" cy="20" r="4" fill="#0B2A4A"/>
+        <path d="M24 24 L24 34 M24 27 L18 22 M24 27 L31 22 M24 34 L19 42 M24 34 L30 40" stroke="#0B2A4A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10 40 Q20 34 30 40 T50 40" stroke="#1E7A46" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M8 46 Q20 40 32 46 T52 46" stroke="#4FA3C4" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="word">
+        <span class="l1">TIYENDERE MALAWI</span>
+        <span class="l2">TOURS &amp; TRAVEL</span>
+      </span>
+    </a>
+
+    <nav class="links" id="navlinks">
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
+      <a href="#alsodo">Office Services</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="tel:+265998756446">Call Us</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <h1>Tiyendere Malawi<br><span class="accent">Tours &amp; Travel</span></h1>
+      <span class="tag script">Discover The Hidden Beauty Of Malawi</span>
+      <p class="lede">From the shores of Lake Malawi to the elephant trails of Liwonde, we plan the trip, book the transport, arrange the stay, sort the entry fees — and walk with you through every step in between.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://wa.me/265998756446" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.23 0 4.32.87 5.9 2.44a8.26 8.26 0 0 1 2.43 5.8c0 4.56-3.72 8.27-8.29 8.27a8.3 8.3 0 0 1-4.22-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.4c0-4.56 3.72-8.25 8.23-8.25M8.53 7.06c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.08 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.8 4.32 3.82 2.14.85 2.57.68 3.04.64.46-.05 1.48-.6 1.69-1.19.2-.58.2-1.08.14-1.19-.06-.1-.23-.16-.48-.28-.26-.13-1.49-.74-1.73-.82-.23-.09-.4-.13-.57.13-.17.26-.65.82-.8 1-.14.16-.29.18-.55.06-.26-.13-1.08-.4-2.06-1.27-.76-.68-1.28-1.51-1.42-1.77-.15-.25-.02-.39.11-.51.11-.11.26-.29.39-.44.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.44-.06-.13-.57-1.42-.8-1.94-.2-.5-.42-.44-.57-.44h-.5"/></svg>
+          Chat on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="tel:+265885355968">Call: +265 885 355 968</a>
+      </div>
+    </div>
+
+    <div class="hero-art reveal in">
+      <svg viewBox="0 0 460 380" fill="none">
+        <circle cx="330" cy="90" r="52" fill="#E3A73B" opacity="0.9"/>
+        <g stroke="#E3A73B" stroke-width="4" stroke-linecap="round" opacity="0.7">
+          <line x1="330" y1="10" x2="330" y2="26"/>
+          <line x1="400" y1="30" x2="388" y2="42"/>
+          <line x1="420" y1="90" x2="404" y2="90"/>
+          <line x1="260" y1="30" x2="272" y2="42"/>
+        </g>
+        <path d="M0 230 Q80 190 140 215 T280 210 T460 220 V380 H0 Z" fill="#123A5E"/>
+        <path d="M0 260 Q90 230 170 250 T340 248 T460 258 V380 H0 Z" fill="#0E3153"/>
+        <path d="M0 300 Q120 275 230 292 T460 290 V380 H0 Z" fill="#4FA3C4" opacity="0.85"/>
+        <path d="M0 320 Q140 305 240 315 T460 314 V380 H0 Z" fill="#3C8FAE"/>
+        <g transform="translate(90,270)" fill="#0B2A4A">
+          <ellipse cx="0" cy="30" rx="22" ry="9"/>
+          <path d="M-20 30 C-20 5 -6 -10 0 -10 C6 -10 20 5 20 30 Z"/>
+          <path d="M-4 -8 C-10 -20 -8 -30 -2 -34 C0 -26 -1 -16 -4 -8 Z"/>
+        </g>
+        <g transform="translate(150,278) scale(0.8)" fill="#0B2A4A" opacity="0.85">
+          <ellipse cx="0" cy="30" rx="22" ry="9"/>
+          <path d="M-20 30 C-20 5 -6 -10 0 -10 C6 -10 20 5 20 30 Z"/>
+          <path d="M-4 -8 C-10 -20 -8 -30 -2 -34 C0 -26 -1 -16 -4 -8 Z"/>
+        </g>
+        <g transform="translate(345,300)" fill="#1B2430" opacity="0.9">
+          <path d="M0 0 L48 0 L44 8 L4 8 Z"/>
+          <path d="M6 8 L18 24 L12 24 L4 8 Z"/>
+          <path d="M30 8 L42 24 L36 24 L26 8 Z"/>
+          <ellipse cx="24" cy="-2" rx="26" ry="3"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 30 C 240 70 480 0 720 20 C 960 40 1200 70 1440 30 L1440 70 L0 70 Z" fill="#FBF7EF"/></svg>
+  </div>
+</section>
+
+<!-- ============ DESTINATIONS STRIP ============ -->
+<section class="destinations">
+  <div class="wrap dest-row">
+    <span class="dest-chip"><span class="dot"></span>Lake Malawi &amp; Cape Maclear</span>
+    <span class="dest-chip"><span class="dot"></span>Liwonde National Park</span>
+    <span class="dest-chip"><span class="dot"></span>Majete Wildlife Reserve</span>
+    <span class="dest-chip"><span class="dot"></span>Mulanje Massif</span>
+    <span class="dest-chip"><span class="dot"></span>Zomba Plateau</span>
+    <span class="dest-chip"><span class="dot"></span>Nyika Plateau</span>
+  </div>
+</section>
+
+<!-- ============ SERVICES / TRAIL ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Services</span>
+      <h2>Every leg of the trip, handled</h2>
+      <p>Think of it as your itinerary laid out stop by stop — we plan it, book it and stay on call while you travel.</p>
+    </div>
+
+    <div class="trail">
+
+      <div class="stop reveal">
+        <div class="stop-marker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        </div>
+        <div class="stop-body">
+          <span class="stage">Before you travel</span>
+          <h3>Trip Planning</h3>
+          <p>We map out your route, pace and budget — matching Malawi's parks, lakeshore and highlands to the days you actually have.</p>
+        </div>
+      </div>
+
+      <div class="stop reveal">
+        <div class="stop-marker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="6" width="15" height="12" rx="2"/><path d="M16 10h3l3 4v4h-6"/><circle cx="6" cy="19" r="2"/><circle cx="17.5" cy="19" r="2"/></svg>
+        </div>
+        <div class="stop-body">
+          <span class="stage">Getting around</span>
+          <h3>Transport Arrangements</h3>
+          <p>Airport transfers, road transport between regions, and 4x4 game-drive vehicles booked and ready before you land.</p>
+        </div>
+      </div>
+
+      <div class="stop reveal">
+        <div class="stop-marker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8Z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <div class="stop-body">
+          <span class="stage">While you're here</span>
+          <h3>Food Arrangements</h3>
+          <p>Meals arranged along the route — from lodge dining to local dishes worth detouring for.</p>
+        </div>
+      </div>
+
+      <div class="stop reveal">
+        <div class="stop-marker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
+        </div>
+        <div class="stop-body">
+          <span class="stage">Where you sleep</span>
+          <h3>Accommodation Arrangements</h3>
+          <p>Lakeside lodges, safari camps or city hotels — booked to match your budget and your itinerary's rhythm.</p>
+        </div>
+      </div>
+
+      <div class="stop reveal">
+        <div class="stop-marker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9a3 3 0 1 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a3 3 0 1 1 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1Z"/><line x1="13" y1="5" x2="13" y2="19" stroke-dasharray="2 2"/></svg>
+        </div>
+        <div class="stop-body">
+          <span class="stage">At the gate</span>
+          <h3>Entry Fees</h3>
+          <p>Park permits, reserve entry and site fees sorted in advance, so nothing holds up the day.</p>
+        </div>
+      </div>
+
+      <div class="stop reveal">
+        <div class="stop-marker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+        </div>
+        <div class="stop-body">
+          <span class="stage">The main event</span>
+          <h3>Activities During Trip</h3>
+          <p>Game drives, boat safaris, mountain hikes and lake excursions — lined up so each day has a reason to wake up early.</p>
+        </div>
+      </div>
+
+      <div class="stop reveal">
+        <div class="stop-marker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="stop-body">
+          <span class="stage">Anytime</span>
+          <h3>Consultancy Services</h3>
+          <p>Not sure where to start? Talk to us first — route advice, timing, and honest guidance before you book anything.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE / GALLERY ============ -->
+<section class="experience" id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">From Arrival To Adventure</span>
+      <h2>What travelling with us looks like</h2>
+      <p>Replace these three panels with your own photos from the shoot — arrivals, game drives and cabin crew all have a place saved for them.</p>
+    </div>
+
+    <div class="exp-grid">
+      <div class="exp-card reveal">
+        <div class="exp-media">
+          <img src="images/airport-arrival.jpg" alt="Arrivals at Kamuzu International Airport" onerror="this.style.display='none'">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#E3A73B" stroke-width="1.6"><path d="M2 22h20"/><path d="M6.5 22 9 8l1-3.5L12 3l2 1.5L15 8l2.5 14"/><path d="M9 12h6"/></svg>
+          <span class="cap">Kamuzu International Airport</span>
+        </div>
+        <div class="exp-text">
+          <h3>A smooth first step</h3>
+          <p>We meet you at arrivals, handle the paperwork, and get you straight onto the road.</p>
+        </div>
+      </div>
+
+      <div class="exp-card reveal">
+        <div class="exp-media">
+          <img src="images/safari-drive.jpg" alt="Game drive with elephants at Liwonde National Park" onerror="this.style.display='none'">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#E3A73B" stroke-width="1.6"><path d="M4 18v-4l3-6h6l3 6v4"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/><path d="M4 12h12"/></svg>
+          <span class="cap">Liwonde &amp; Majete Reserves</span>
+        </div>
+        <div class="exp-text">
+          <h3>Out where the wildlife is</h3>
+          <p>Open-vehicle game drives timed for the hours elephant, hippo and antelope are actually out.</p>
+        </div>
+      </div>
+
+      <div class="exp-card reveal">
+        <div class="exp-media">
+          <img src="images/crew-departure.jpg" alt="Cabin crew walking on the tarmac" onerror="this.style.display='none'">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#E3A73B" stroke-width="1.6"><path d="M17 16l5-1-8-8-3 1L2 3l1 5 4.5 4.5-1 3 4-1 5 5z"/></svg>
+          <span class="cap">Fly In, Fly Out</span>
+        </div>
+        <div class="exp-text">
+          <h3>Booked to connect properly</h3>
+          <p>Flights, transfers and check-ins timed to fit, not fought against.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WE ALSO DO ============ -->
+<section class="alsodo" id="alsodo">
+  <div class="wrap">
+    <div class="alsodo-panel reveal">
+      <div class="alsodo-left">
+        <span class="script">We Also Do</span>
+        <h3>Office &amp; document services</h3>
+        <p>Same office, different errand — drop in for the paperwork side of things too.</p>
+      </div>
+      <div class="alsodo-list">
+        <div class="alsodo-item">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M8 16h8"/></svg></span>
+          <div><h4>Typing</h4><p>Assignments, letters and reports typed clean and ready to print.</p></div>
+        </div>
+        <div class="alsodo-item">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
+          <div><h4>Printing</h4><p>Documents, photos and forms printed while you wait.</p></div>
+        </div>
+        <div class="alsodo-item">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6M9 18h4"/></svg></span>
+          <div><h4>CV &amp; Cover Letter Writing</h4><p>A CV and cover letter built to get you past the first read.</p></div>
+        </div>
+        <div class="alsodo-item">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+          <div><h4>Data Entry</h4><p>Records, lists and forms entered accurately, at whatever volume you need.</p></div>
+        </div>
+        <div class="alsodo-item">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-6 3 4 4-7"/></svg></span>
+          <div><h4>Business Plan Writing</h4><p>A clear, lender-ready plan for your business idea, start to finish.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="ctaband" id="contact">
+  <div class="wrap">
+    <span class="script reveal">Tiyendere.</span>
+    <h2 class="reveal">Let's go, then.</h2>
+    <p class="reveal">Call, WhatsApp, or stop by our Lilongwe office — tell us where in Malawi you're headed and we'll take it from there.</p>
+    <div class="phones reveal">
+      <a class="phone-pill" href="tel:+265998756446">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +265 998 756 446
+      </a>
+      <a class="phone-pill" href="tel:+265885355968">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +265 885 355 968
+      </a>
+      <a class="phone-pill" href="https://wa.me/265998756446" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.23 0 4.32.87 5.9 2.44a8.26 8.26 0 0 1 2.43 5.8c0 4.56-3.72 8.27-8.29 8.27a8.3 8.3 0 0 1-4.22-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.4c0-4.56 3.72-8.25 8.23-8.25M8.53 7.06c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.08 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.8 4.32 3.82 2.14.85 2.57.68 3.04.64.46-.05 1.48-.6 1.69-1.19.2-.58.2-1.08.14-1.19-.06-.1-.23-.16-.48-.28-.26-.13-1.49-.74-1.73-.82-.23-.09-.4-.13-.57.13-.17.26-.65.82-.8 1-.14.16-.29.18-.55.06-.26-.13-1.08-.4-2.06-1.27-.76-.68-1.28-1.51-1.42-1.77-.15-.25-.02-.39.11-.51.11-.11.26-.29.39-.44.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.44-.06-.13-.57-1.42-.8-1.94-.2-.5-.42-.44-.57-.44h-.5"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div class="foot-brand">
+        <svg viewBox="0 0 60 60" fill="none">
+          <circle cx="30" cy="30" r="29" fill="#FFFFFF" opacity="0.08"/>
+          <circle cx="24" cy="20" r="4" fill="#E3A73B"/>
+          <path d="M24 24 L24 34 M24 27 L18 22 M24 27 L31 22 M24 34 L19 42 M24 34 L30 40" stroke="#E3A73B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10 40 Q20 34 30 40 T50 40" stroke="#1E7A46" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span>Tiyendere Malawi Tours &amp; Travel</span>
+      </div>
+      <div class="foot-links">
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#alsodo">Office Services</a>
+        <a href="tel:+265998756446">+265 998 756 446</a>
+        <a href="tel:+265885355968">+265 885 355 968</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Tiyendere Malawi Tours &amp; Travel. Lilongwe, Malawi.</span>
+      <span>Discover The Hidden Beauty Of Malawi.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/265998756446" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.23 0 4.32.87 5.9 2.44a8.26 8.26 0 0 1 2.43 5.8c0 4.56-3.72 8.27-8.29 8.27a8.3 8.3 0 0 1-4.22-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.4c0-4.56 3.72-8.25 8.23-8.25M8.53 7.06c-.16 0-.43.06-.65.31-.23.25-.87.85-.87 2.08 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.8 4.32 3.82 2.14.85 2.57.68 3.04.64.46-.05 1.48-.6 1.69-1.19.2-.58.2-1.08.14-1.19-.06-.1-.23-.16-.48-.28-.26-.13-1.49-.74-1.73-.82-.23-.09-.4-.13-.57.13-.17.26-.65.82-.8 1-.14.16-.29.18-.55.06-.26-.13-1.08-.4-2.06-1.27-.76-.68-1.28-1.51-1.42-1.77-.15-.25-.02-.39.11-.51.11-.11.26-.29.39-.44.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.44-.06-.13-.57-1.42-.8-1.94-.2-.5-.42-.44-.57-.44h-.5"/></svg>
+</a>
+
+<script>
+  // mobile nav toggle
+  const burger = document.getElementById('burger');
+  const navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', () => {
+    const open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navlinks.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }));
+
+  // scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
